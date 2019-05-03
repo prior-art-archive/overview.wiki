@@ -2,9 +2,11 @@
 
 Replace the current production version of the Prior Art Archive (v1) with a version that exclusively uses MIT controlled infrastructure to power the user experience (v2).
 
+## Infrastructure
+
 
 ## Tasks
-The tasks required for this migration are captured in the [v2 Deployment milestone](https://github.com/prior-art-archive/overview/milestone/2)
+The specific github issues required for this migration are captured in the [v2 Deployment milestone](https://github.com/prior-art-archive/overview/milestone/2).  Also listing them here would be redundant and would likely get stale fast.
 
 
 * Achieve feature parity between v1 and v2
