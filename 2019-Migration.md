@@ -16,5 +16,5 @@ The specific github issues required for this migration are captured in the [v2 D
 
 ## Timeline
 
-May 2019: Achieve baseline feature parity
-June 2019: DB migrations, testing, data migration, deployment
+* May 2019: Achieve baseline feature parity
+* June 2019: DB migrations, testing, data migration, deployment
