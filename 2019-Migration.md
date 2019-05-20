@@ -6,7 +6,10 @@ Replace the current production version of the Prior Art Archive (v1) with a vers
 Development and production are set up to continuously deploy based on what exists in the master and dev branches today.
 
 ## Tasks
-The specific github issues required for this migration are captured in the [v2 Deployment milestone](https://github.com/prior-art-archive/priorartarchive.org/milestone/1).  Also listing them here would be redundant and would likely get stale fast; though [#1](/prior-art-archive/priorartarchive.org/1) may work.
+The specific github issues required for this migration are captured in the [v2 Deployment milestone](https://github.com/prior-art-archive/priorartarchive.org/milestone/1).  Also listing them here would be redundant and would likely get stale fast; though this format
+[#1](/prior-art-archive/priorartarchive.org/issues/1) 
+[#2](/prior-art-archive/priorartarchive.org/issues/2)
+works.
 
 * Achieve feature parity between v1 and v2
 * Remove in-code version references
