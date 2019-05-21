@@ -1,6 +1,7 @@
 ## Goals
 
-Replace the current production version of the Prior Art Archive (v1) with a version that exclusively uses MIT controlled infrastructure to power the user experience (v2).
+Replace the current production version of the Prior Art Archive (v1) with a version that
+exclusively uses MIT controlled infrastructure to power the user experience (v2).
 
 ## CI
 Development and production are set up to continuously deploy based on what exists in the master and dev branches today.
@@ -13,7 +14,7 @@ The specific github issues required for this migration are captured in the [v2 D
 * Achieve feature parity between v1 and v2
 * Remove in-code version references
 * Use database migrations
-* Manual testing of the v2 feature set
+* Manual testing of the v2 feature set, coord w/ Cisco
 * Migrate data from v1 to v2
 
 ## Timeline
