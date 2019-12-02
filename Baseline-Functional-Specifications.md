@@ -27,7 +27,7 @@ This section outlines a series of functional components which would be part of a
 
 ### Identity / Account API
 
-A back end service responsible for authentication, likely using some variant of OAuth.
+A service responsible for authentication, likely using some variant of OAuth.
 
 #### This will support
 
@@ -36,10 +36,10 @@ A back end service responsible for authentication, likely using some variant of 
 
 #### This will be used by
 
-* File upload API
-* Web upload interface
-* Upload status / review interface
-* Search interface (primary)
+* [File upload API](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#file-upload-api)
+* [Web upload interface](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#web-upload-interface)
+* [Upload status / review interface](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#upload-status--review-interface)
+* [Search interface (primary)](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#search-interface-primary)
 
 ### File upload API
 
