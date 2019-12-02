@@ -58,8 +58,8 @@ A service responsible for receiving and processing individual file uploads.  Thi
 
 #### This will be invoked by
 
-* Bulk upload mechanism
-* Web upload interface
+* [Bulk upload mechanism](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#bulk-upload-mechanism)
+* [Web upload interface](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#web-upload-interface)
 
 ### File de-duplication
 
@@ -76,7 +76,7 @@ This is an upload pipeline component that takes a document identifier and indica
 
 #### This will be invoked by
 
-* File upload API
+* [File upload API](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#file-upload-api)
 
 ### Metadata extraction
 
@@ -93,7 +93,7 @@ This is an upload pipeline component that takes a document identifier and extrac
 
 #### This will be invoked by
 
-* File upload API
+* [File upload API](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#file-upload-api)
 
 ### Bulk upload
 
@@ -105,7 +105,7 @@ Key stakeholders need a way to upload tens / hundreds / thousands of files in on
 
 #### This will be coupled to the architecture
 
-* Identity / Account API
+* [Identity / Account API](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#identity--account-api)
 
 #### This will be invoked by
 
@@ -197,7 +197,7 @@ When files have been uploaded they need to be put in an accessible archive for u
 
 #### This will be invoked by
 
-* File upload API
+* [File upload API](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#file-upload-api)
 
 ### Upload indexing (primary)
 
@@ -216,7 +216,7 @@ This will be part of the upload pipeline.
 
 #### This will be invoked by
 
-* Search interface
+* [Search interface](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#search-interface]
 
 ### Search interface (primary)
 
@@ -252,7 +252,7 @@ USPTO query formats are non-trivial.  The query parser will take a string and co
 
 #### This will be invoked by
 
-* Search interface (primary)
+* [Search interface (primary)](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#search-interface-primary)
 
 ### Upload indexing (third party)
 
