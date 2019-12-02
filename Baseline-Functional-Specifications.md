@@ -28,7 +28,7 @@ A back end service responsible for authentication, likely using some variant of 
 
 ### File upload API
 
-A back end service responsible for receiving and processing individual file uploads.  This service would be primarily responsible for coordinating the upload process, centralizing error handling, and ensuring that each step in the pipeline is followed correctly.
+A service responsible for receiving and processing individual file uploads.  This service would be primarily responsible for coordinating the upload process, centralizing error handling, and ensuring that each step in the pipeline is followed correctly.
 
 #### This will support
 
@@ -107,17 +107,47 @@ The web upload interface would allow a user to upload an individual PDF file int
 
 #### This will be coupled to the architecture
 
+* TBD
+
 #### This will be invoked by
+
+* TBD (possibly the user directly; possibly triggered by an SFTP event)
 
 ### Upload status / review interface
+
+A user interface that allows uploaders to see their upload history and upload status / outcomes.
+
 #### This will support
+
+* Presenting a list of past uploads
+* Displaying statuses / errors associated with past uploads
+* Retrying uploads
+* Administrator view of all uploads
+
 #### This will be coupled to the architecture
+
+* Reading from / writing to the upload database
+* Reading from S3
+
 #### This will be invoked by
 
+* The end user directly
+
 ### Centralized logging
+
+We want all systems to log in a way that can be explored centrally.  This will likely leverage something like [loki](https://github.com/grafana/loki)
+
 #### This will support
+
+* Debugging by looking at logs across multiple parts of the system
+
 #### This will be coupled to the architecture
+
+* Scraping log files from each system component
+
 #### This will be invoked by
+
+* Developers and system administrators directly
 
 ### Centralized monitoring / alerts
 #### This will support
