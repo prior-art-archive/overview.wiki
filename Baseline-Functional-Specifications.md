@@ -14,12 +14,12 @@ This section outlines a series of functional components which would be part of a
 
 A back end service responsible for authentication, likely using some variant of OAuth.
 
-It would support the following use cases:
+#### This will support the following use cases:
 
 * Account registration
 * Account authentication (logging in)
 
-This service would be used by the following components:
+#### This will be used by the following components:
 
 * File upload API
 * Web upload interface
@@ -30,20 +30,57 @@ This service would be used by the following components:
 
 A back end service responsible for receiving and processing individual file uploads.  This service would be primarily responsible for coordinating the upload process, centralizing error handling, and ensuring that each step in the pipeline is followed correctly.
 
-This would support the following use cases:
+#### This will support the following use cases:
 
 * Upload a single file (via API)
 * Look up status for a past upload
 * Invoke pipeline components for the upload (e.g. de-duplication, metadata extraction, archival, indexing)
 
-The service would be invoked by the following components:
+#### This will be coupled to the core architecture in the following ways:
+
+* It will read from the document database.
+* It will access s3.
+
+#### This will coupled to the core architecture in the following ways:
+
+* It will read and write from / to the document database.
+* It will read and write from / to s3.
+
+#### This will be invoked by the following components:
 
 * Bulk upload mechanism
 * Web upload interface
 
-### File deduplication
+### File de-duplication
+
+This is an upload pipeline component that takes a document identifier and indicates if it is a duplicate in the system.
+
+#### This will support the following use cases:
+
+* Determine all other instances of a specified document.
+
+#### This will coupled to the core architecture in the following ways:
+
+* It will read from the document database.
+* It will read from s3.
+
+#### This will be invoked by the following components:
+
+* File upload API
 
 ### Metadata extraction
+
+This is an upload pipeline component that takes a document identifier and extracts 
+
+It will be coupled to the upload architecture in the following ways:
+
+* It will read from the upload database.
+* It will access s3.
+
+It will be invoked by the following components:
+
+* File upload API
+
 
 ### Bulk upload (e.g. SFTP)
 
