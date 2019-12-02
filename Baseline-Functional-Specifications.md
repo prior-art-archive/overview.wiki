@@ -10,6 +10,21 @@ This document is an attempt to translate those challenges and lessons into a new
 
 This section outlines a series of functional components which would be part of a complete product offering.  This document does not make an attempt to prioritize these components but rather to lay out a vision for the complete system in a way that would support iterative development by pursuing each component individually.
 
+* [Identity / Account API](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#identity--account-api)
+* [File upload API](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#file-upload-api)
+* [File de-duplication](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#file-de-duplication)
+* [Metadata extraction](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#metadata-extraction)
+* [Bulk upload](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#bulk-upload)
+* [Web upload interface](web-upload-interface)
+* [Upload status / review interface](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#upload-status--review-interface)
+* [Centralized logging](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#centralized-logging)
+* [Centralized monitoring / alerts](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#centralized-monitoring--alerts)
+* [Upload archival](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#upload-archival)
+* [Upload indexing (primary)](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#upload-indexing)
+* [Search interface (primary)](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#upload-indexing-primary)
+* [USPTO query parsing](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#uspto-query-parsing)
+* [Upload indexing (third party)](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#upload-indexing-third-party)
+
 ### Identity / Account API
 
 A back end service responsible for authentication, likely using some variant of OAuth.
