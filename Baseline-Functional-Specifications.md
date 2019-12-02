@@ -135,7 +135,7 @@ A user interface that allows uploaders to see their upload history and upload st
 
 ### Centralized logging
 
-We want all systems to log in a way that can be explored centrally.  This will likely leverage something like [loki](https://github.com/grafana/loki)
+We want all systems to log in a way that can be explored centrally.  This will likely leverage something like [Loki](https://github.com/grafana/loki)
 
 #### This will support
 
@@ -150,36 +150,109 @@ We want all systems to log in a way that can be explored centrally.  This will l
 * Developers and system administrators directly
 
 ### Centralized monitoring / alerts
+
+We want all systems to report key metrics in a way that can be monitored centrally.  This will likely leverage something like [Prometheus](https://prometheus.io/)
+
 #### This will support
+
+* Alerting when a portion of the system is down
+* Alerting when key metrics indicate a system failure
+* Providing a system health dashboard
+
 #### This will be coupled to the architecture
+
+* Scraping metrics from each system component
+
 #### This will be invoked by
+
+* Developers and system administrators directly
 
 ### Upload archival
+
+When files have been uploaded they need to be put in an accessible archive for use by the system.  This storage should be inexpensive and allow for users to potentially view / download the file.  S3 is a logical choice.
+
 #### This will support
+
+* Storage of uploaded files and associated metadata.
+* Organization of uploaded files and associated metadata.
+
 #### This will be coupled to the architecture
+
+* This may not actually be a moving part so much as an S3 instance.
+
 #### This will be invoked by
+
+* File upload API
 
 ### Upload indexing (primary)
+
+Searching and accessing stored files will require indexing.  Given the complexity of the query language for retrieving files (USPTO standard) it will be powered by an ElasticSearch instance.
+
+This will be part of the upload pipeline.
+
 #### This will support
+
+* Indexing a given document in terms of its pre-processed metadata within ElasticSearch.
+* Querying the index and providing a list of matching documents.
+
 #### This will be coupled to the architecture
+
+* It will read from / write to ElasticSearch.
+
 #### This will be invoked by
+
+* Search interface
 
 ### Search interface (primary)
+
+This interface will allow end users to search the Prior Art Archive index using the USPTO search syntax.
+
 #### This will support
+
+* Searching the index using USPTO syntax
+* Filtering results
+* Viewing specific documents
+
 #### This will be coupled to the architecture
+
+* Read from ElasticSearch
+* Read from S3
+* Read from Documents database (?)
+
 #### This will be invoked by
+
+* The end user directly
 
 ### USPTO query parsing
+
+USPTO query formats are non-trivial.  The query parser will take a string and convert it into a structured format (e.g. an ElasticSearch query object).
+
 #### This will support
+
+* Parsing a query string and outputting an ElasticSearch query object.
+
 #### This will be coupled to the architecture
+
+* It will not be.  It is a standalone utility package
+
 #### This will be invoked by
+
+* Search interface (primary)
 
 ### Upload indexing (third party)
+
+Third party prior art indexes exist; we will integrate with them so that uploaded files in our system also appear in third party search results (e.g. Google patent search).
+
+This is an upload pipeline component.
+
 #### This will support
+
+* Registering Prior Art Archive content in third party services.
+
 #### This will be coupled to the architecture
+
+* It will read from the document database
+
 #### This will be invoked by
 
-### Search interface (third party)
-#### This will support
-#### This will be coupled to the architecture
-#### This will be invoked by
+* Upload API
