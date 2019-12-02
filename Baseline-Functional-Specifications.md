@@ -36,7 +36,7 @@ A back end service responsible for receiving and processing individual file uplo
 * Look up status for a past upload
 * Invoke pipeline components for the upload (e.g. de-duplication, metadata extraction, archival, indexing)
 
-#### This will coupled to the core architecture
+#### This will be coupled to the architecture
 
 * It will read and write from / to the document database.
 * It will read and write from / to s3.
@@ -54,7 +54,7 @@ This is an upload pipeline component that takes a document identifier and indica
 
 * Determining all other instances of a specified document.
 
-#### This will coupled to the core architecture
+#### This will be coupled to the architecture
 
 * It will read from the document database.
 * It will read from s3.
@@ -71,7 +71,7 @@ This is an upload pipeline component that takes a document identifier and extrac
 
 * Extracting any metadata needed by other components of the system (e.g. indexing)
 
-#### This will be coupled to the upload architecture
+#### This will be coupled to the architecture
 
 * It will read from the upload database.
 * It will access s3.
@@ -80,57 +80,76 @@ This is an upload pipeline component that takes a document identifier and extrac
 
 * File upload API
 
-### Bulk upload (e.g. SFTP)
+### Bulk upload
+
+Key stakeholders need a way to upload tens / hundreds / thousands of files in one setting.  Bulk upload would likely take the form of SFTP + a lambda trigger that invokes the upload API, though in theory there are other types of client possible that should be at least briefly considered (e.g. utility scripts, native applications, web interfaces).
+
 #### This will support
-#### This will be coupled to the upload architecture
+
+* Uploading multiple files to the upload API in one user action.
+
+#### This will be coupled to the architecture
+
+* Identity / Account API
+
 #### This will be invoked by
 
+* The user directly
+
 ### Web upload interface
+
+The web upload interface would allow a user to upload an individual PDF file into the system.
+
 #### This will support
-#### This will be coupled to the upload architecture
+
+* Uploading of a single file to the upload API.
+* Success / Failure indication that the upload arrived (not necessarily that it was processed)
+
+#### This will be coupled to the architecture
+
 #### This will be invoked by
 
 ### Upload status / review interface
 #### This will support
-#### This will be coupled to the upload architecture
+#### This will be coupled to the architecture
 #### This will be invoked by
 
 ### Centralized logging
 #### This will support
-#### This will be coupled to the upload architecture
+#### This will be coupled to the architecture
 #### This will be invoked by
 
 ### Centralized monitoring / alerts
 #### This will support
-#### This will be coupled to the upload architecture
+#### This will be coupled to the architecture
 #### This will be invoked by
 
 ### Upload archival
 #### This will support
-#### This will be coupled to the upload architecture
+#### This will be coupled to the architecture
 #### This will be invoked by
 
 ### Upload indexing (primary)
 #### This will support
-#### This will be coupled to the upload architecture
+#### This will be coupled to the architecture
 #### This will be invoked by
 
 ### Search interface (primary)
 #### This will support
-#### This will be coupled to the upload architecture
+#### This will be coupled to the architecture
 #### This will be invoked by
 
 ### USPTO query parsing
 #### This will support
-#### This will be coupled to the upload architecture
+#### This will be coupled to the architecture
 #### This will be invoked by
 
 ### Upload indexing (third party)
 #### This will support
-#### This will be coupled to the upload architecture
+#### This will be coupled to the architecture
 #### This will be invoked by
 
 ### Search interface (third party)
 #### This will support
-#### This will be coupled to the upload architecture
+#### This will be coupled to the architecture
 #### This will be invoked by
