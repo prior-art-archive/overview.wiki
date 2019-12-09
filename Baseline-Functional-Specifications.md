@@ -20,7 +20,7 @@ This section outlines a series of functional components which would be part of a
 * [Centralized logging](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#centralized-logging)
 * [Centralized monitoring / alerts](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#centralized-monitoring--alerts)
 * [Upload archival](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#upload-archival)
-* [CPC Decoration](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#cpc-decoration)
+* [CPC decoration](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#cpc-decoration)
 * [Upload indexing (primary)](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#upload-indexing)
 * [Search interface (primary)](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#upload-indexing-primary)
 * [USPTO query parsing](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#uspto-query-parsing)
@@ -200,7 +200,7 @@ When files have been uploaded they need to be put in an accessible archive for u
 
 * [File upload API](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#file-upload-api)
 
-### CPC Decoration
+### CPC decoration
 
 We rely on a third party to decorate uploaded files with CPC data; this cannot be done at the time of metadata extraction as it is a batch process.
 
