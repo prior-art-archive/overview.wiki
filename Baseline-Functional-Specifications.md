@@ -15,7 +15,7 @@ This section outlines a series of functional components which would be part of a
 * [File de-duplication](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#file-de-duplication)
 * [Metadata extraction](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#metadata-extraction)
 * [Bulk upload](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#bulk-upload)
-* [Web upload interface](web-upload-interface)
+* [Web upload interface](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#web-upload-interface)
 * [Upload status / review interface](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#upload-status--review-interface)
 * [Centralized logging](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#centralized-logging)
 * [Centralized monitoring / alerts](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#centralized-monitoring--alerts)
