@@ -1,13 +1,12 @@
-Over the past year the MIT and Cisco team has been working together to maintain v1 of Prior Art Archive while also working to develop a v2 that improves the functionality and architecture.  That process has had some challenges but more importantly has resulted in a wealth of lessons learned.
+Over the past year the MIT and Cisco team has worked together to maintain v1 of the Prior Art Archive while also developing a v2 that improves the functionality and architecture.  
 
-This document is an attempt to translate those challenges and lessons into a new "baseline" architecture which is intended to:
+This document is an attempt to translate challenges and lessons learned in the v2 push into a future "baseline" architecture, aiming to:
 
-1. Minimize ongoing server costs.
-2. Support the two primary user types (uploader and searcher) either directly, or via modular components developed outside of our core team.
-3. Ensure maintainability by thoroughly documenting each system component and ensuring that logs / debug trails are accessible to current and future developers.
+1. Minimize server costs.
+2. Support two primary user types (uploader and searcher), either directly or via modular components [developed outside of a core team]
+3. Better document each system component, ensuring logs / debug trails are accessible to current and future developers.
 
 ## Functional Components
-
 This section outlines a series of functional components which would be part of a complete product offering.  This document does not make an attempt to prioritize these components but rather to lay out a vision for the complete system in a way that would support iterative development by pursuing each component individually.
 
 * [Identity / Account API](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications#identity--account-api)
