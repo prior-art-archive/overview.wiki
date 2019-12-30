@@ -6,6 +6,10 @@ This document is an attempt to translate challenges and lessons learned in the v
 2. Support two primary user types (uploader and searcher), either directly or via modular components [developed outside of a core team]
 3. Better document each system component, ensuring logs / debug trails are accessible to current and future developers.
 
+## Visual overview
+
+![](https://user-images.githubusercontent.com/208884/71586532-8af03a00-2ae8-11ea-9338-3c7dde36877b.png)
+
 ## Functional Components
 This section outlines a series of functional components which would be part of a complete product offering.  This document does not make an attempt to prioritize these components but rather to lay out a vision for the complete system in a way that would support iterative development by pursuing each component individually.
 
